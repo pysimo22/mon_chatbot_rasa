@@ -1,0 +1,23 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_restaurant
+  - ask_help
+
+actions:
+  - action_restaurant_recommendation
+
+responses:
+  utter_greet:
+    - text: "Bonjour ! Comment puis-je vous aider ?"
+
+  utter_goodbye:
+    - text: "Au revoir ! Bonne journée."
+
+  utter_help:
+    - text: "Je peux vous recommander des restaurants !"
+
+  utter_default:
+    - text: "Je n'ai pas compris, pouvez-vous reformuler ?"

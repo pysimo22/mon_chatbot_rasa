@@ -1,0 +1,29 @@
+version: "3.1"
+
+stories:
+  - story: accueil
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - story: accueil puis restaurant
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_restaurant
+      - action: action_restaurant_recommendation
+
+  - story: demande directe restaurant
+    steps:
+      - intent: ask_restaurant
+      - action: action_restaurant_recommendation
+
+  - story: demande aide
+    steps:
+      - intent: ask_help
+      - action: utter_help
+
+  - story: au revoir
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye

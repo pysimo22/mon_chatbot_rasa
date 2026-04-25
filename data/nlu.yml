@@ -1,0 +1,32 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - Bonjour
+      - Salut
+      - Hello
+      - Coucou
+      - Bonsoir
+
+  - intent: goodbye
+    examples: |
+      - Au revoir
+      - Bye
+      - À bientôt
+      - Bonne journée
+
+  - intent: ask_restaurant
+    examples: |
+      - Je cherche un restaurant
+      - Où manger ce soir ?
+      - Recommande-moi un resto
+      - Tu connais un bon restaurant ?
+      - J'ai faim, où aller ?
+
+  - intent: ask_help
+    examples: |
+      - Aide-moi
+      - Help
+      - Que peux-tu faire ?
+      - Tu peux faire quoi ?
